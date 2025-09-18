@@ -1,0 +1,26 @@
+body{
+    background-color: black;
+    color: white;
+}
+.container{
+    display: flex;
+    justify-content: center;
+    #fir, #sec, #thir, #forth, #fifth{
+        list-style: none;
+        line-height: 30px;
+        border: 1px solid black;
+        padding: 50px;
+        margin-top: 50px;
+    }
+}
+
+.footer{
+    margin-top: 30px;
+   img{
+    margin-left: 600px;
+   }
+
+   h4{
+    margin-left: 520px;
+   }
+}

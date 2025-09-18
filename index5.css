@@ -1,0 +1,30 @@
+.container{
+    margin-top: 80px;
+    padding-left: 20px;
+    padding-right: 20px;
+    margin-left: 50px;
+    margin-right: 50px;
+   background: linear-gradient(270.04deg, #01B8D9 0.05%, #24CEED 97.84%);
+    display: flex;
+    .content{
+        padding: 50px;
+        color: white;
+    }
+
+    .pp{
+        padding-left: 10px;
+        padding-bottom: 50px;
+    }
+
+    .btn{
+        button{
+            margin-left: 450px;
+            margin-top: 150px;
+            font-size: 30px;
+            padding: 10px;
+            background-color: white;
+            color: #01B8D9;
+            border: 1px solid white;
+        }
+    }
+}
